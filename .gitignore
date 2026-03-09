@@ -1,0 +1,7 @@
+# Fichiers d'environnement
+.env
+
+# Fichiers Python et cache
+__pycache__/
+*.pyc
+.pytest_cache/

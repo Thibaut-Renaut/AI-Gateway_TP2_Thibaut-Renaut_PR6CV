@@ -1,0 +1,23 @@
+Alice Dupont
+Développeuse Backend & IA
+Lieu : Paris, France
+Email : alice.dupont@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeuse Python - TechCorp (2023 - Présent)
+- Développement d'APIs REST avec FastAPI.
+- Création de dashboards interactifs avec Streamlit pour l'équipe data.
+- Intégration de modèles de langage (LLMs) via l'API OpenAI pour automatiser le traitement de tickets support.
+
+Développeuse Junior - WebSolutions (2021 - 2023)
+- Maintenance de scripts Python pour l'extraction de données.
+- Gestion de bases de données PostgreSQL.
+
+FORMATION
+Master Informatique, spécialité Data Science - Sorbonne Université (2021)
+Licence Informatique - Université de Lyon (2019)
+
+COMPÉTENCES
+Langages : Python, SQL, JavaScript
+Frameworks : FastAPI, Streamlit, Django
+Outils : Git, Docker, API REST
