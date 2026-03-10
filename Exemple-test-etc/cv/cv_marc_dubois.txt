@@ -1,0 +1,20 @@
+Marc Dubois
+Architecte Java / Spring Boot
+Lieu : Lille, France
+Email : marc.dubois@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Tech Lead Java - BankCorp (2015 - Présent)
+- Refonte complète du système d'information en microservices Java.
+- Encadrement d'une équipe de 5 développeurs.
+- Sécurisation des transactions financières.
+
+Développeur Java - Assurances Mutuelles (2010 - 2015)
+- Maintenance d'applications monolithiques J2EE.
+
+FORMATION
+Master Informatique - Université de Lille (2010)
+
+COMPÉTENCES
+Langages : Java, C++, XML
+Frameworks : Spring Boot, Hibernate, Angular

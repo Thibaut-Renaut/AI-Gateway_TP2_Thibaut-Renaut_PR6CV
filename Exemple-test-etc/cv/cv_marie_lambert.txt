@@ -1,0 +1,18 @@
+Marie Lambert
+Consultante Cybersécurité
+Lieu : Paris, France
+Email : m.lambert@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Analyste SOC - SecureTech (2020 - Présent)
+- Surveillance et analyse des alertes de sécurité.
+- Scripting en Python pour automatiser la récolte de logs.
+- Audit de code et tests d'intrusion sur des applications web.
+
+FORMATION
+Master Cybersécurité - EPITA (2019)
+
+COMPÉTENCES
+Domaines : Pentesting, Cryptographie, Analyse réseau
+Langages : Python, C, Bash
+Outils : Wireshark, Metasploit, Splunk

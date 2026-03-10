@@ -1,0 +1,17 @@
+Sarah Blanc
+Développeuse Backend PHP/Symfony
+Lieu : Rennes, France
+Email : sarah.blanc@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeuse Symfony - E-Commerce Plus (2019 - Présent)
+- Création du backend pour une plateforme de vente en ligne.
+- Développement d'APIs REST en PHP.
+- Intégration de systèmes de paiement (Stripe, PayPal).
+
+FORMATION
+Licence Informatique (2018)
+
+COMPÉTENCES
+Langages : PHP, SQL, JavaScript
+Frameworks : Symfony, API Platform, Bootstrap

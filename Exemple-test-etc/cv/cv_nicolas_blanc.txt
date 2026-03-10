@@ -1,0 +1,18 @@
+Nicolas Perrin
+Développeur Fullstack
+Lieu : Nice, France
+Email : nico.perrin@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeur Freelance (2021 - Présent)
+- Création de sites web variés pour des PME.
+- Développement de bots Discord en Python.
+- Création de petites interfaces internes avec Streamlit pour la comptabilité.
+- Intégration basique de ChatGPT pour de la génération de texte.
+
+FORMATION
+Autodidacte
+
+COMPÉTENCES
+Langages : Python, JavaScript, PHP
+Frameworks : Node.js, Streamlit, React

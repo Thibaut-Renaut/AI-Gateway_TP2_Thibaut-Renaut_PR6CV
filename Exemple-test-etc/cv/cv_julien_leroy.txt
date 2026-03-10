@@ -1,0 +1,20 @@
+Julien Leroy
+Développeur Junior Python
+Lieu : Strasbourg, France
+Email : julien.leroy@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Projet de fin de formation - Le Wagon (2023)
+- Création d'une application web de location de matériel.
+- Développement d'une API basique avec Flask.
+- Utilisation de l'API OpenAI pour générer des descriptions d'annonces.
+
+Ancien métier : Responsable Logistique (2015 - 2022)
+- Reconversion professionnelle vers le développement web.
+
+FORMATION
+Bootcamp Le Wagon - Développeur Web (2023)
+
+COMPÉTENCES
+Langages : Python, Ruby, HTML/CSS
+Frameworks : Flask, Ruby on Rails

@@ -1,0 +1,18 @@
+Emma Petit
+Data Scientist
+Lieu : Toulouse, France
+Email : emma.p@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Data Scientist - AeroAnalytics (2021 - Présent)
+- Modélisation prédictive des pannes moteurs (Random Forest, XGBoost).
+- Nettoyage et analyse exploratoire de données avec Pandas.
+- Présentation des résultats aux équipes métiers via des dashboards Tableau.
+
+FORMATION
+Master Big Data - Toulouse INP (2021)
+
+COMPÉTENCES
+Langages : Python, R, SQL
+Bibliothèques : Scikit-learn, Pandas, NumPy, Matplotlib
+Outils : Jupyter, Tableau Software

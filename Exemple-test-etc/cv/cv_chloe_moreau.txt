@@ -1,0 +1,17 @@
+Chloé Moreau
+Développeuse Frontend React
+Lieu : Montpellier, France
+Email : c.moreau@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeuse UI - Startup App (2020 - Présent)
+- Intégration de maquettes Figma en composants React.
+- Gestion d'état avec Redux.
+- Connexion aux APIs REST fournies par l'équipe backend.
+
+FORMATION
+BTS SIO (2019)
+
+COMPÉTENCES
+Langages : JavaScript, TypeScript, HTML/CSS
+Frameworks : React, Next.js, TailwindCSS

@@ -1,0 +1,17 @@
+Alexandre Roux
+Ingénieur Cloud & DevOps
+Lieu : Marseille, France
+Email : alex.roux@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+DevOps Engineer - CloudNet (2018 - Présent)
+- Automatisation de l'infrastructure avec Terraform et Ansible.
+- Création de scripts Python pour le monitoring des serveurs.
+- Déploiement de conteneurs Docker sur des clusters Kubernetes.
+
+FORMATION
+Master Réseaux et Télécoms (2017)
+
+COMPÉTENCES
+Outils : Docker, Kubernetes, AWS, Terraform
+Langages : Bash, Python, Go

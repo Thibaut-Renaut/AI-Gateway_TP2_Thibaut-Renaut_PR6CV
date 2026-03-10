@@ -1,0 +1,20 @@
+Lucas Martin
+Ingénieur Machine Learning & Backend
+Lieu : Lyon, France
+Email : lucas.martin@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Lead Developer IA - InnovTech (2020 - Présent)
+- Architecture et développement d'APIs REST en Python (FastAPI).
+- Création d'outils internes avec Streamlit pour visualiser les performances des modèles.
+- Fine-tuning et intégration de LLMs (Claude 3, GPT-4) pour des chatbots métiers.
+
+Développeur Python - WebData (2017 - 2020)
+- Scraping et traitement de données massives.
+
+FORMATION
+École d'Ingénieurs INSA Lyon (2017)
+
+COMPÉTENCES
+Langages : Python, Go, SQL
+Frameworks : FastAPI, Streamlit, LangChain, PyTorch

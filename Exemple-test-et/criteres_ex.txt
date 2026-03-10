@@ -1,3 +1,0 @@
-Maîtrise de Python, au moins 3 ans d'expérience, savoir développer des API.
-
-Connaissance de Streamlit, expérience avec les LLM (Intelligence Artificielle).

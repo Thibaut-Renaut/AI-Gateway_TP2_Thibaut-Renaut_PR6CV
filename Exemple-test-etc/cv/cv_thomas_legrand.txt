@@ -1,0 +1,23 @@
+Thomas Legrand
+Développeur Fullstack & Backend
+Lieu : Nantes, France
+Email : t.legrand@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Ingénieur Software - DataPulse (2022 - Présent)
+- Développement d'architectures backend performantes avec FastAPI.
+- Conception d'interfaces de visualisation de données avec Streamlit.
+- Automatisation de workflows en utilisant des APIs de LLMs (Gemini, OpenAI).
+
+Développeur Python - SoftInnovation (2020 - 2022)
+- Création de scripts de scraping et de nettoyage de données.
+- Optimisation de requêtes SQL sur PostgreSQL.
+
+FORMATION
+Master Ingénierie Informatique - IMT Atlantique (2020)
+Licence Mathématiques et Informatique - Université de Rennes (2018)
+
+COMPÉTENCES
+Langages : Python, SQL, Java
+Frameworks : FastAPI, Streamlit, Flask
+Outils : Docker, Git, LangChain, APIs REST

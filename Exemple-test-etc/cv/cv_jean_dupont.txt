@@ -1,0 +1,23 @@
+Jean Dupont
+Développeur Frontend & Webdesigneur
+Lieu : Lyon, France
+Email : jean.dupont@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeur Web - Freelance (2023 - Présent)
+- Développement d'interfaces utilisateur avec React et Tailwind CSS.
+- Création de prototypes interactifs sur Figma.
+- Intégration de maquettes responsives pour clients e-commerce.
+
+Développeur Junior - CréaWeb (2021 - 2023)
+- Maintenance de sites vitrines sous WordPress.
+- Optimisation du SEO technique et des performances d'affichage.
+
+FORMATION
+Master Design Numérique - École de Design (2021)
+Licence Informatique - Université de Lyon (2019)
+
+COMPÉTENCES
+Langages : HTML5, CSS3, JavaScript (ES6+), TypeScript
+Frameworks : React, Vue.js, Tailwind CSS
+Outils : Figma, Git, Adobe XD, Docker

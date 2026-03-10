@@ -1,0 +1,3 @@
+Développeur(se) Backend avec Python comme langage principal. Au minimum 3 ans d'expérience professionnelle globale dans la tech. Expérience avérée dans la conception et le développement d'APIs REST (FastAPI, Flask ou Django REST).
+
+Capacité à créer des interfaces graphiques internes avec Streamlit. Expérience concrète dans l'intégration d'APIs de modèles d'Intelligence Artificielle (LLMs comme OpenAI, Gemini ou Claude). Maîtrise de Docker ou des pipelines CI/CD pour le déploiement.

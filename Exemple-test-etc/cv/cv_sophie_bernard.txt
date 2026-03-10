@@ -1,0 +1,21 @@
+Sophie Bernard
+Développeuse Backend Python
+Lieu : Bordeaux, France
+Email : s.bernard@email.com
+
+EXPÉRIENCE PROFESSIONNELLE
+Développeuse Backend - E-Shop Solutions (2019 - Présent)
+- Conception et maintenance d'APIs complexes avec Django REST Framework.
+- Optimisation des bases de données MySQL et Redis.
+- Mise en place de pipelines CI/CD sur GitLab.
+
+Développeuse Web - Agence digitale (2018 - 2019)
+- Création de sites vitrines en PHP/WordPress.
+
+FORMATION
+Licence Pro Développeur Web - Université de Bordeaux (2018)
+
+COMPÉTENCES
+Langages : Python, PHP, JavaScript
+Frameworks : Django, Flask, Vue.js
+Outils : Git, Docker, CI/CD
