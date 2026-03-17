@@ -1,0 +1,12 @@
+[theme]
+# Couleur principale (Boutons, barres de chargement, focus) - Choix d'un bleu professionnel
+primaryColor = "#0066cc"
+
+# Couleur de fond principale
+backgroundColor = "#f0f0f0ff"
+
+# Couleur de fond du menu latéral
+secondaryBackgroundColor = "#ebebebff"
+
+# Couleur du texte (Gris très foncé pour contraster avec le fond clair)
+textColor = "#1f1f1f"

@@ -1,1 +1,0 @@
-mcp pour qu'un serveur puisse utiliser mon llm sans utiliser l'interface, via les routes api je crois

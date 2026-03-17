@@ -28,7 +28,6 @@ def evaluate_cv_with_gemini(cv_text, criteres_obl, criteres_souh, historique_val
     Critères souhaitables : {criteres_souh}
     """
     
-    # Injection conditionnelle de l'apprentissage
     if use_few_shot:
         if historique_valides:
             prompt += "\nProfils précédemment VALIDÉS (utilise-les comme référence positive) :\n"
@@ -121,7 +120,6 @@ with tab_config:
             col1.text(f"- {cv['nom']} ({cv['statut']})")
             if col2.button("Supprimer", key=f"del_{i}"):
                 st.session_state.cv_list.pop(i)
-                # Réajustement de l'index si on supprime un CV avant ou sur l'index courant
                 if i <= st.session_state.current_cv_index and st.session_state.current_cv_index > 0:
                     st.session_state.current_cv_index -= 1
                 st.rerun()
@@ -143,9 +141,17 @@ with tab_eval:
                 
                 if len(st.session_state.api_call_timestamps) >= 5:
                     wait_time = int(60 - (current_time - st.session_state.api_call_timestamps[0]))
-                    st.warning(f"Limite API atteinte. Reprise dans {wait_time} secondes.")
+                    
+                    countdown_placeholder = st.empty()
+                    for seconds_left in range(wait_time, 0, -1):
+                        countdown_placeholder.warning(f"Limite atteinte (5 CVs par minutes). Reprise automatique dans {seconds_left} secondes...")
+                        time.sleep(1)
+                        
+                    countdown_placeholder.empty()
+                    st.rerun()
+                    
                 else:
-                    with st.spinner("Analyse IA en cours..."):
+                    with st.spinner("Analyse en cours..."):
                         st.session_state.api_call_timestamps.append(current_time)
                         valides = [cv for cv in st.session_state.cv_list[:idx] if cv['statut'] == "Validé"] if use_few_shot else []
                         rejetes = [cv for cv in st.session_state.cv_list[:idx] if cv['statut'] == "Rejeté"] if use_few_shot else []
@@ -191,36 +197,45 @@ with tab_results:
     elif st.session_state.current_cv_index < len(st.session_state.cv_list):
         st.warning("Évaluation en cours...")
     else:
+        # Préparation des données
         df = pd.DataFrame(st.session_state.cv_list)
         df_display = df[["nom", "statut", "score", "competences"]].copy()
-        df_display["competences"] = df_display["competences"].apply(lambda x: ", ".join(x) if isinstance(x, list) else x)
+        df_display.columns = ["Candidat", "Décision", "Score IA", "Compétences"]
         
+        # Nettoyage des données pour l'affichage
+        df_display["Compétences"] = df_display["Compétences"].apply(lambda x: ", ".join(x) if isinstance(x, list) else x)
+        df_display["Score IA"] = pd.to_numeric(df_display["Score IA"], errors="coerce")
+        
+        # Fonction de formatage conditionnel
+        def coloriser_decision(val):
+            if val == "Validé":
+                return "color: #00cc66; font-weight: bold;"
+            elif val == "Rejeté":
+                return "color: #ff4b4b; font-weight: bold;"
+            return ""
+
+        tableau_style = df_display.style.map(coloriser_decision, subset=["Décision"])
+
         st.dataframe(
-            df_display,
+            tableau_style,
             column_config={
-                "nom": "Candidat", "statut": "Décision",
-                "score": st.column_config.ProgressColumn("Score IA", format="%d/100", min_value=0, max_value=100),
-                "competences": "Compétences"
+                "Candidat": "Candidat",
+                "Décision": "Décision",
+                "Score IA": st.column_config.ProgressColumn(
+                    "Score IA",
+                    format="%d/100",
+                    min_value=0,
+                    max_value=100
+                ),
+                "Compétences": "Compétences détectées"
             },
-            hide_index=True, use_container_width=True
+            hide_index=True, 
+            use_container_width=True
         )
         
         st.write("---")
-        col_res1, col_res2 = st.columns(2)
         
-        with col_res1:
-            if st.button("Reconfigurer l'analyse (Conserver les CVs)"):
-                # Réinitialise l'état d'évaluation de tous les CVs en mémoire
-                for cv in st.session_state.cv_list:
-                    cv['statut'] = "À évaluer"
-                    cv['score'] = None
-                    cv['explication'] = None
-                    cv['competences'] = []
-                st.session_state.current_cv_index = 0
-                st.rerun()
-                
-        with col_res2:
-            if st.button("Nouvelle session (Effacer toutes les données)"):
-                st.session_state.cv_list = []
-                st.session_state.current_cv_index = 0
-                st.rerun()
+        if st.button("Nouvelle session", use_container_width=True):
+            for key in list(st.session_state.keys()):
+                del st.session_state[key]
+            st.rerun()
